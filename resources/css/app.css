@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.jsx';
+@source '../**/*.js';
+
+:root {
+    --bg-canvas: #FAF7F2;
+    --bg-surface: #F2EBE1;
+    --text-primary: #1E1C1A;
+    --text-muted: #6B655E;
+    --border-hairline: #DDD5C9;
+    --accent-brand: #C85A17;
+    --accent-olive: #4F5D47;
+    --status-sold-out: #8A847D;
+}
+
+@theme {
+    /* Typography — Earthy Modern Editorial */
+    --font-serif: 'Playfair Display', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Brand Color Tokens */
+    --color-canvas: #FAF7F2;
+    --color-surface: #F2EBE1;
+    --color-primary: #1E1C1A;
+    --color-muted: #6B655E;
+    --color-hairline: #DDD5C9;
+    --color-brand: #C85A17;
+    --color-olive: #4F5D47;
+    --color-sold-out: #8A847D;
+}
+
+@layer base {
+    html {
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+    }
+
+    h1, h2, h3, h4 {
+        font-family: var(--font-serif);
+    }
+}

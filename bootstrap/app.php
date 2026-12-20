@@ -18,6 +18,8 @@ return Application::configure(basePath: dirname(__DIR__))
             HandleInertiaRequests::class,
         ]);
 
+        $middleware->redirectGuestsTo('/admin/login');
+
         $middleware->alias([
             'role' => EnsureUserRole::class,
         ]);

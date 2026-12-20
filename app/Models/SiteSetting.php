@@ -18,4 +18,16 @@ class SiteSetting extends Model
         'key',
         'value',
     ];
+
+    /**
+     * Return all site settings as an associative key => value array.
+     *
+     * @return array<string, string|null>
+     */
+    public static function getAllKeyValue(): array
+    {
+        return static::query()
+            ->pluck('value', 'key')
+            ->toArray();
+    }
 }
